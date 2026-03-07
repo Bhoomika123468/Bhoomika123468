@@ -1,16 +1,12 @@
-## Hi there 👋
 
-<!--
-**Bhoomika123468/Bhoomika123468** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi my name is Bhoomika patil 👋
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m currently working on improving my technical and coding skills.
+- 🌱 I’m currently learning as an Electronics and Communication Engineering (EC) student.
+- 👯 I’m looking to collaborate on beginner projects related to electronics and programming.
+- 🤔 I’m looking for help with learning programming, GitHub, and electronics projects.
+- 💬 Ask me about electronics basics, student life, and learning new technologies.
+- 📫 How to reach me: GitHub - https://github.com/Bhoomika123468
+- 😄 Pronouns: She
+- ⚡ Fun fact: I enjoy learning new technologies and explor
+- ing electronics projects.
