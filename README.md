@@ -7,6 +7,5 @@
 - 🤔 I’m looking for help with learning programming, GitHub, and electronics projects.
 - 💬 Ask me about electronics basics, student life, and learning new technologies.
 - 📫 How to reach me: GitHub - https://github.com/Bhoomika123468
-- 😄 Pronouns: She
-- ⚡ Fun fact: I enjoy learning new technologies and explor
-- ing electronics projects.
+- 😄 Pronouns: She/Her
+- ⚡ Fun fact: I enjoy learning new technologies and exploring electronics projects.
